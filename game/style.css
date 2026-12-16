@@ -1,0 +1,19 @@
+/* Night Catch — page shell. One job: a dark sea backdrop, canvas centred. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #04101f;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+canvas {
+  display: block;
+  background: #081426;
+  cursor: pointer;
+  box-shadow: 0 0 60px rgba(20, 80, 140, 0.35);
+}
